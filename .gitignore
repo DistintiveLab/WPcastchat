@@ -1,0 +1,5 @@
+.env
+*.png
+middleware.log*
+__pycache__/
+*.pyc
